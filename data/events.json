@@ -16,35 +16,9 @@
       "law": "專業法規",
       "other": "其他"
     },
-    "generated": "2026-12-07T00:10:30+08:00"
+    "generated": "2026-12-14T06:38:21+08:00"
   },
   "events": [
-    {
-      "date": "2026-12-05",
-      "title": "2026年度 手術電刀安全工作坊",
-      "location": "台灣手術全期護理學會",
-      "credits": {},
-      "cat": "pro",
-      "src": "perio",
-      "online": false,
-      "region": "other",
-      "ctext": "精選公告，詳見學會",
-      "url": "https://www.torna.org.tw/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "115年護理研究創新與數位教學成果發表暨頒獎典禮 -",
-      "location": "臺中榮民總醫院研究大樓一樓 臺中市西屯區臺灣大道四段1650號",
-      "credits": {
-        "nurse": 4.4
-      },
-      "cat": "pro",
-      "src": "nuna",
-      "online": false,
-      "region": "central",
-      "ctext": "",
-      "url": "https://www.nurse.org.tw/publicUI/D/D101.aspx"
-    },
     {
       "date": "2026-12-31",
       "title": "酸鹼不平衡與動脈氣體分析 線上課程PART1",
